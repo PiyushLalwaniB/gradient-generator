@@ -1,0 +1,51 @@
+   
+        #mybutton, #mybutton2 {
+                border-radius: 15px;
+                background-color: rgb(163, 236, 129);
+                align-items: center;
+                height: auto;
+                padding: 10px  20px;
+                cursor: pointer;
+                color: white;
+                border: none;
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                gap: 20px;
+
+        
+        }
+        body{
+        margin: 0;
+        min-height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        background: linear-gradient(to right, #051937, #008793);
+        }
+        .button{
+                justify-content: center;
+                display: flex;
+                align-items: center;
+                gap: 15px;
+            
+        }
+        h2{
+                text-align: center;
+                margin: 0;
+                color: white;
+        }
+        .copyCode{
+                background-color: rgba(255, 255, 255, 0.2);
+                border: 1px solid rgba(255, 255, 255, 0.5);
+                border-radius: 15px;
+                padding: 15px 20px;
+                text-align: center;
+                backdrop-filter: blur(10px);
+}
+        section{
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+                gap: 20px;
+        }
